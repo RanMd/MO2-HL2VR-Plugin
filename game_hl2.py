@@ -32,7 +32,7 @@ class HL2Game(BasicGame):
     def executables(self):
         return [
             mobase.ExecutableInfo(
-                "Half-Life 2 VR", QFileInfo(self.gameDirectory(), "hlvr.exe")
+                "Half-Life 2 VR", QFileInfo(self.gameDirectory(), "hl2vr.exe")
             ),
             mobase.ExecutableInfo(
                 "Hammer Editor", QFileInfo(self.gameDirectory(), "bin/Hammer.exe")
